@@ -82,15 +82,20 @@ const Benefits = () => {
     <ScrollReveal
       id="nos-avantages"
       aria-label="Nos avantages"
-      className="relative overflow-hidden bg-background font-sans [will-change:transform,opacity] [transform:translateZ(0)]"
+      className="relative overflow-hidden font-sans"
+      style={{
+        backgroundColor: "#f0f6fa",
+        backgroundImage: "radial-gradient(circle, #c8dde8 1.2px, transparent 1.2px)",
+        backgroundSize: "22px 22px",
+      }}
     >
-      <div className="container relative mx-auto px-6 py-16 sm:py-24">
+      <div className="mx-auto max-w-screen-2xl px-5 py-14 md:px-10 md:py-24 lg:px-12 xl:px-16">
         {/* Header */}
         <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-          <span className="inline-flex items-center rounded-full border border-brand/20 bg-brand/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-brand">
+          <span className="inline-flex items-center rounded-full border border-brand/20 bg-brand/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-brand md:px-4 md:py-1.5 md:text-xs md:tracking-[0.18em]">
             Pourquoi les restaurateurs choisissent CoinCarrière
           </span>
-          <h2 className="mt-6 font-display text-3xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+          <h2 className="mt-4 font-display text-xl font-bold leading-[1.12] tracking-tight text-foreground md:mt-6 md:text-4xl lg:text-5xl">
             Nos{" "}
             <span className="whitespace-nowrap font-extrabold text-[#046A9A]">
               Avantages
@@ -100,7 +105,7 @@ const Benefits = () => {
 
         {/* Cards grid */}
         <motion.ul
-          className="mt-14 grid grid-cols-1 gap-5 sm:mt-16 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3"
+          className="mt-10 grid grid-cols-1 gap-5 md:mt-14 md:grid-cols-2 md:gap-5 lg:grid-cols-3 lg:gap-6"
           variants={listVariants}
           initial="hidden"
           whileInView="visible"
@@ -110,16 +115,16 @@ const Benefits = () => {
             <motion.li
               key={title}
               variants={cardVariants}
-              className="group relative flex flex-col rounded-2xl border border-border/70 bg-background/80 p-6 backdrop-blur-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.02] hover:border-brand/40 hover:bg-background hover:shadow-[0_22px_50px_-20px_hsl(var(--brand)/0.35)] sm:p-7 [will-change:transform,opacity] [transform:translateZ(0)]"
+              className="group relative flex flex-col rounded-2xl border border-border/70 bg-background/80 p-5 backdrop-blur-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.02] hover:border-brand/40 hover:bg-background hover:shadow-[0_22px_50px_-20px_hsl(var(--brand)/0.35)] md:p-7 [will-change:transform,opacity] [transform:translateZ(0)]"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand/10 text-brand ring-1 ring-brand/15 transition-all duration-300 group-hover:bg-brand group-hover:text-brand-foreground group-hover:ring-brand sm:h-14 sm:w-14">
-                <Icon className="h-6 w-6 sm:h-7 sm:w-7" strokeWidth={2} />
+              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-brand/10 text-brand ring-1 ring-brand/15 transition-all duration-300 group-hover:bg-brand group-hover:text-brand-foreground group-hover:ring-brand md:h-14 md:w-14 md:rounded-xl">
+                <Icon className="h-4 w-4 md:h-7 md:w-7" strokeWidth={2} />
               </div>
 
-              <h3 className="mt-5 font-display text-lg font-semibold text-foreground sm:text-xl">
+              <h3 className="mt-4 font-display text-sm font-semibold text-foreground md:mt-5 md:text-lg lg:text-xl">
                 {title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
+              <p className="mt-2 text-[11px] leading-relaxed text-muted-foreground md:mt-2 md:text-sm lg:text-base">
                 {description}
               </p>
             </motion.li>

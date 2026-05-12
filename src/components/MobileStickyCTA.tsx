@@ -50,7 +50,7 @@ const MobileStickyCTA = ({
           transition={{ type: "spring", stiffness: 280, damping: 24 }}
           className="fixed inset-x-0 bottom-0 z-50 sm:hidden pb-[env(safe-area-inset-bottom)]"
         >
-          <div className="flex justify-center px-4 pb-4">
+          <div className="flex justify-center px-5 pb-5 pt-1">
             <div className="relative w-full max-w-[280px] rounded-2xl bg-[#0170A7] shadow-[0_-10px_30px_-16px_rgba(2,18,36,0.45)]">
               {/* Close button */}
               <button

@@ -31,39 +31,34 @@ const Process = () => {
     <ScrollReveal
       id="notre-processus"
       aria-label="Notre processus"
-      className="relative overflow-hidden bg-background font-sans"
+      className="relative overflow-hidden font-sans"
+      style={{
+        backgroundColor: "#f0f6fa",
+        backgroundImage: "radial-gradient(circle, #c8dde8 1.2px, transparent 1.2px)",
+        backgroundSize: "22px 22px",
+      }}
     >
-      {/* Background Image + Light Overlay */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: "url('/images/background.jpg')" }}
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-white/80"
-      />
 
-      <div className="container relative mx-auto px-6 py-16 sm:py-24">
+      <div className="mx-auto max-w-screen-2xl px-5 py-14 md:px-10 md:py-24 lg:px-12 xl:px-16">
         {/* Header */}
         <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-          <span className="inline-flex items-center rounded-full border border-brand/20 bg-brand/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-brand">
+          <span className="inline-flex items-center rounded-full border border-brand/20 bg-brand/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-brand md:px-4 md:py-1.5 md:text-xs md:tracking-[0.18em]">
             Simple • Rapide • Efficace
           </span>
-          <h2 className="mt-6 font-display text-2xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-3xl lg:text-5xl">
+          <h2 className="mt-4 font-display text-lg font-bold leading-[1.12] tracking-tight text-foreground md:mt-6 md:text-3xl lg:text-5xl">
             L'embauche en{" "}
             <span className="whitespace-nowrap font-extrabold text-[#046A9A]">
               48h
             </span>
           </h2>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+          <p className="mt-4 max-w-2xl text-xs leading-relaxed text-muted-foreground md:mt-5 md:text-base lg:text-lg">
             Un processus clair en 4 étapes pour recruter du personnel fiable
             sans perdre de temps.
           </p>
         </div>
 
         {/* Steps */}
-        <div className="relative mt-14 sm:mt-20">
+        <div className="relative mt-10 md:mt-14 lg:mt-20">
           {/* Animated Connecting Line - Desktop Only */}
           <div className="absolute left-1/2 top-8 hidden h-[3px] w-[72%] -translate-x-1/2 md:block">
             <div className="relative h-full w-full">
@@ -85,7 +80,7 @@ const Process = () => {
           </div>
 
           <motion.ol
-            className="relative grid grid-cols-1 gap-12 md:grid-cols-4 md:gap-6"
+            className="relative grid grid-cols-1 gap-10 md:grid-cols-4 md:gap-6"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.3 }}
@@ -100,14 +95,14 @@ const Process = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
                 {/* Number Circle */}
-                <div className="relative z-10 flex h-16 w-16 items-center justify-center rounded-full bg-brand font-display text-2xl font-bold text-brand-foreground ring-4 ring-background transition-all duration-300 group-hover:shadow-[0_18px_40px_-12px_hsl(var(--brand)/0.55)]">
+                <div className="relative z-10 flex h-12 w-12 items-center justify-center rounded-full bg-brand font-display text-lg font-bold text-brand-foreground ring-4 ring-background transition-all duration-300 group-hover:shadow-[0_18px_40px_-12px_hsl(var(--brand)/0.55)] md:h-16 md:w-16 md:text-2xl">
                   {step.number}
                 </div>
 
-                <h3 className="mt-5 font-display text-lg font-semibold text-foreground sm:text-xl">
+                <h3 className="mt-4 font-display text-sm font-semibold text-foreground md:mt-5 md:text-lg lg:text-xl">
                   {step.title}
                 </h3>
-                <p className="mt-2 max-w-[18rem] text-sm leading-relaxed text-muted-foreground sm:text-base">
+                <p className="mt-2 max-w-[18rem] text-[11px] leading-relaxed text-muted-foreground md:mt-2 md:text-sm lg:text-base">
                   {step.description}
                 </p>
               </motion.li>
